@@ -7,14 +7,15 @@ import { getBaseColorsForThemeDefinitionOnly } from "./base-colors";
 const baseColors = getBaseColorsForThemeDefinitionOnly();
 
 export const DEFAULT_ACCENT_COLORS: ChartColorV2[] = [
-  "#509EE3", // accent0 - blue
-  "#88BF4D", // accent1 - green
-  "#A989C5", // accent2 - purple
-  "#EF8C8C", // accent3 - red
-  "#F9D45C", // accent4 - yellow
-  "#F2A86F", // accent5 - orange
-  "#98D9D9", // accent6 - cyan
-  "#7172AD", // accent7 - indigo
+  // Vircle BO2 chart palette
+  "#2563EB", // accent0 - blue
+  "#0D9488", // accent1 - teal
+  "#EA449A", // accent2 - pink
+  "#F59E0B", // accent3 - amber
+  "#647285", // accent4 - slate
+  "#8B5CF6", // accent5 - violet
+  "#38BDF8", // accent6 - light blue
+  "#F9A8D4", // accent7 - pastel pink
 ];
 
 export const LIGHT_THEME_ACCENT_COLORS: ChartColorV2[] = [

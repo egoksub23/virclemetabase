@@ -241,9 +241,9 @@ const getActualColors = (brand: BrandRamp) => ({
   "input-background": baseColors.orionAlphaInverse[10],
   "input-focus": baseColors.blue[70],
   "modal-overlay": baseColors.orionAlpha[70],
-  "navbar-admin": baseColors.octopus[80],
-  "navbar-admin-inverse": baseColors.octopus[60],
-  "navbar-admin-secondary": baseColors.octopus[60],
+  "navbar-admin": "#2563EB", // Vircle blue
+  "navbar-admin-inverse": "#1D4ED8",
+  "navbar-admin-secondary": "#60A5FA",
   "segmented_control-hover": baseColors.orionAlphaInverse[30],
   "segmented_control-pressed": baseColors.orionAlphaInverse[20],
   "segmented_control-selected": baseColors.orionAlphaInverse[20],

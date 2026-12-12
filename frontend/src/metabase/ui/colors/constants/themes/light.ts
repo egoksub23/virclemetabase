@@ -1,3 +1,4 @@
+/* eslint-disable metabase/no-color-literals -- Vircle brand */
 import type { MetabaseThemeV2 } from "../../types";
 import { LIGHT_THEME_ACCENT_COLORS } from "../accent-colors";
 import { getBaseColorsForThemeDefinitionOnly } from "../base-colors";
@@ -247,9 +248,9 @@ const getActualColors = (brand: BrandRamp) => ({
   "input-background": baseColors.orionAlpha[5],
   "input-focus": baseColors.blue[20],
   "modal-overlay": baseColors.orionAlpha[60],
-  "navbar-admin": baseColors.octopus[60],
-  "navbar-admin-inverse": baseColors.octopus[80],
-  "navbar-admin-secondary": baseColors.octopus[40],
+  "navbar-admin": "#2563EB", // Vircle blue
+  "navbar-admin-inverse": "#1D4ED8",
+  "navbar-admin-secondary": "#60A5FA",
   "segmented_control-hover": baseColors.orionAlpha[10],
   "segmented_control-pressed": baseColors.orionAlpha[20],
   "segmented_control-selected": baseColors.white,

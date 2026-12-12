@@ -13,6 +13,9 @@ import type {
   MetabaseEmbeddingThemeV2,
 } from "./types";
 
+// eslint-disable-next-line metabase/no-color-literals -- Vircle brand
+const VIRCLE_DEFAULT_COLORS: ColorSettings = { brand: "#EA449A" };
+
 /**
  * Derives the _full_ metabase themes given a theme configuration.
  * Applies to both the main app and modular embedding.
@@ -33,6 +36,10 @@ export function deriveFullMetabaseTheme({
   embeddingThemeOverride?: MetabaseEmbeddingThemeV2;
   forceDynamicBrandRamp?: boolean;
 }): MetabaseDerivedThemeV2 {
+  // Vircle: BO2 pink is the default brand colour, applied like an Appearance setting so the
+  // whole dynamic brand ramp follows it. A real Appearance setting still wins.
+  whitelabelColors = { ...VIRCLE_DEFAULT_COLORS, ...(whitelabelColors ?? {}) };
+
   // Filter out protected colors from embedding theme overrides.
   // Some colors (such as the Metabase brand color) should not be modifiable.
   const filteredEmbeddingColors = _.omit(
