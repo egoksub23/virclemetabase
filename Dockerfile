@@ -2,7 +2,8 @@
 # STAGE 1: builder
 ###################
 
-FROM node:22-bullseye AS builder
+# Vircle: bullseye is EOL (security pool 404s); bookworm builds the same.
+FROM node:22-bookworm AS builder
 
 ARG MB_EDITION=oss
 ARG VERSION
